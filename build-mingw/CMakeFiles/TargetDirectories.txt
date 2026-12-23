@@ -1,0 +1,3 @@
+C:/Users/Admin/Desktop/New folder (2)/CPU_Scheduling_GUI_Qt/build-mingw/CMakeFiles/CPUSchedulingSimulator.dir
+C:/Users/Admin/Desktop/New folder (2)/CPU_Scheduling_GUI_Qt/build-mingw/CMakeFiles/edit_cache.dir
+C:/Users/Admin/Desktop/New folder (2)/CPU_Scheduling_GUI_Qt/build-mingw/CMakeFiles/rebuild_cache.dir
