@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # CPU Scheduling Simulator — Desktop GUI (C++ / Qt 6)
 
 A native Windows/Linux/macOS desktop GUI for an Operating Systems semester project.
@@ -47,3 +48,6 @@ cmake --build build -j
 - Average metric = sum of process metric values / number of processes
 
 This is an educational simulator, not a real kernel scheduler.
+=======
+# CPU-Scheduling-Simulator
+>>>>>>> 4ed324417b7cd51102358a5a406c7a7def9f3b3a
